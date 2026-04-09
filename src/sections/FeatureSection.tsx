@@ -123,7 +123,9 @@ function FeatureRow({
   return (
     <div
       className={`grid items-center gap-8 md:grid-cols-2 md:gap-14 ${
-        withDivider ? 'border-t border-neutral-200 pt-10 md:pt-14' : ''
+        withDivider
+          ? 'mt-12 border-t border-black/10 pt-12 md:mt-16 md:pt-16'
+          : ''
       }`}
     >
       <div
