@@ -42,11 +42,7 @@ export function ChatSection() {
     <Section id="pricing" className="bg-white">
       <Container>
         <FadeUp>
-          <SectionHeading
-            align="center"
-            title="지금 이런 고민, 혹시 있으신가요?"
-            description="카카오톡으로 상담하듯, 흔한 질문을 미리 보여드려요. 모든 대화는 예시이며 실제 상담 내용과 다를 수 있습니다."
-          />
+          <SectionHeading align="center" title="지금 이런 고민, 혹시 있으신가요?" />
         </FadeUp>
 
         <motion.div

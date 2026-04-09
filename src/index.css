@@ -20,6 +20,15 @@
     color: #171717;
     background: #fafafa;
     font-family: inherit;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  :where(input, textarea, select, [contenteditable='true']) {
+    -webkit-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
   }
   #root {
     min-height: 100svh;
