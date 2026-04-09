@@ -1,0 +1,6 @@
+/* Design tokens — referenced via Tailwind theme extension where needed */
+
+:root {
+  --card-radius: 24px;
+  --card-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}

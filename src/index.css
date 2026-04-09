@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans:
+    'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo',
+    'Malgun Gothic', 'Noto Sans KR', sans-serif;
+}
+
+@import './styles/tokens.css';
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    font-family: var(--font-sans);
+  }
+  body {
+    margin: 0;
+    min-height: 100svh;
+    color: #171717;
+    background: #fafafa;
+    font-family: inherit;
+  }
+  #root {
+    min-height: 100svh;
+    width: 100%;
+  }
+
+  :where(a, button, input, textarea, select):focus-visible {
+    outline: 2px solid rgb(249 115 22 / 0.75);
+    outline-offset: 3px;
+  }
+
+  :where(a, button):focus:not(:focus-visible) {
+    outline: none;
+  }
+}
+
+@layer utilities {
+  @keyframes hero-caret-blink {
+    0%,
+    49.999% {
+      opacity: 1;
+    }
+    50%,
+    100% {
+      opacity: 0;
+    }
+  }
+
+  .animate-hero-caret-blink {
+    animation: hero-caret-blink 1.06s linear infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-hero-caret-blink {
+      animation: none;
+      opacity: 1;
+    }
+  }
+
+  /* 형광펜: 글자 상단 ~35%는 비우고 아래 영역만 노란 형광색으로 채움 (모서리 직각) */
+  .hero-highlighter {
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    color: inherit;
+    background-image: linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 36%,
+      #fde047 36%,
+      #fde047 100%
+    );
+    background-repeat: no-repeat;
+  }
+}
