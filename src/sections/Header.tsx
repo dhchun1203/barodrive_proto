@@ -58,7 +58,7 @@ export function Header() {
           바로운전연수
         </motion.a>
 
-        <nav className="hidden items-center gap-8 text-sm font-medium text-neutral-700 md:flex">
+        <nav className="hidden items-center gap-8 text-base font-medium text-neutral-700 md:flex">
           {nav.map((item) => (
             <motion.a
               key={item.href}
